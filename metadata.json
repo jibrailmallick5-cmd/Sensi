@@ -1,0 +1,8 @@
+{
+  "name": "SENSI PRO",
+  "description": "Futuristic mobile gaming sensitivity calculator, HUD layout advisor, and custom profile manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
